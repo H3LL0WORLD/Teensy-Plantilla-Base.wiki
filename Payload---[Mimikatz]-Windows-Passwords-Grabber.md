@@ -1,11 +1,11 @@
 ### ¿Que hace?
-1. Descargar mimikatz.
-1. Extraer contraseñas usando mimikatz.
-1. Enviar log por correo.
-1. Eliminar log y mimikatz
+1. Descarga mimikatz.
+1. Extrae contraseñas de inicio de sesión (Windows).
+1. Envía log por correo.
+1. Elimina log y mimikatz
 
 ### Requisitos:
-1. Cuenta de correo (gmail) para enviar el log con [acceso a aplicaciones menos seguras](www.google.com/security/lesssecureapps) activo.
+1. Cuenta de correo (gmail) para enviar el log con [acceso a aplicaciones menos seguras](https://www.google.com/security/lesssecureapps) activo.
 1. Link de descarga directa de mimikatz x64 y x32 bits
 
 ## Uso
