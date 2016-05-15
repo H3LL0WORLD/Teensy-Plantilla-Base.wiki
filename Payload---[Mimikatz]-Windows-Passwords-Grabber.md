@@ -1,4 +1,4 @@
-### ¿Que hace esto?:
+### ¿Que hace?
 1. Descargar mimikatz.
 1. Extraer contraseñas usando mimikatz.
 1. Enviar log por correo.
@@ -7,6 +7,8 @@
 ### Requisitos:
 1. Cuenta de correo (gmail) para enviar el log con [acceso a aplicaciones menos seguras](www.google.com/security/lesssecureapps) activo.
 1. Link de descarga directa de mimikatz x64 y x32 bits
+
+## Uso
 1. Descargar [plantilla base](https://github.com/H3LL0WORLD/TeensyPayloads).
 1. Poner el codigo entre la función payload al final de la plantilla.
 1. Cambiar el valor de las variables: FROM, TO, PASS, x64, x32
