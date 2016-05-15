@@ -14,4 +14,4 @@ Básicamente cualquier cosa que pueda lograr con acceso físico, pero de una man
 * [Tienda Oficial](https://www.pjrc.com/store/teensy32.html)
 * [Plantilla Base](https://github.com/H3LL0WORLD/TeensyPayloads)
 * [Tutoriales] (https://www.youtube.com/channel/UCN1R36uVmYCnfKj-1YTSivA)
-* [Payloads](#)
+* [Payloads](https://github.com/H3LL0WORLD/TeensyPayloads/wiki/Payloads)
