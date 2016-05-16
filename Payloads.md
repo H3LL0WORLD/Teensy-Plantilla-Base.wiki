@@ -1,7 +1,5 @@
 Payloads creados usando la [plantilla base](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base).
-* [Payload - Hola Mundo](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payoad---Hola-Mundo)
-* [Payload - [Mimikatz] Extraer y enviar contraseñas de windows por correo](https://github.com/H3LL0WORLD/TeensyPayloads/wiki/Payload---%5BMimikatz%5D-Windows-Passwords-Grabber)
-* [Payload - [Mimikatz] desde USB](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base
-***
-/wiki/Payload---Mimikatz-USB)
+* [Payload - Hola Mundo](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payoad----Hola-Mundo)
+* [Payload - [Mimikatz] Extraer y enviar contraseñas de windows por correo](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---%5BMimikatz%5D-Windows-Passwords-Grabber)
+* [Payload - [Mimikatz] desde USB](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Mimikatz-USB)
 * [Payload - [Netcat] Shell Reversa](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Shell-Reversa-Netcat)
