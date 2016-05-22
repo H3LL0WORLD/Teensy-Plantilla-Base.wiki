@@ -6,6 +6,7 @@
 * Version para Teensy 3.2 y mejoras: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 
 ##Uso
+1. Poner el código en la función payload al final de la [plantilla base](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base).
 1. Modificar la variable 'Protocolo' con el protocolo a usar (normalmente TCP).
 1. Modificar la variable 'nombreRegla' con el nombre que se le asignará a la regla.
 1. Modificar la variable 'Puerto' con el puerto a abrir.
