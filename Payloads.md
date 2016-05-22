@@ -6,3 +6,4 @@ Payloads creados usando la [plantilla base](https://github.com/H3LL0WORLD/Teensy
 * [Payload - Abrir puerto firewall](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Abrir-Puerto-Firewall)
 * [Payload - Crear usuario privilegiado](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Crear-usuario-privilegiado)
 * [Payload - Iniciar red hospedada](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Iniciar-red-hospedada)
+* [Payload - Desactivar Firewall](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Desactivar-Firewall)
