@@ -15,7 +15,7 @@
 * Version para Teensy 3.2 y mejoras: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 
 ##Uso
-1. Poner el código en la función payload al final de la plantilla base.
+1. Poner el código en la función payload al final de la [plantilla base](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base).
 1. Modificar las variable 'SERVER_MALO' con la IP y el PUERTO que obtendrá la shell reversa.
 1. Compilar y ejecutar.
 
