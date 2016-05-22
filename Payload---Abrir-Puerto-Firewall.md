@@ -1,3 +1,15 @@
+##¿Que hace?
+1. Crea una regla en el firewall para abrir el puerto con el protocolo especificado.
+
+##Creditos:
+* [Versión para USB Rubber Ducky](http://ducktoolkit-411.rhcloud.com/ScriptServlet), credito a sus respectivos autores.
+* Version para Teensy 3.2 y mejoras: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
+
+##Uso
+1. Modificar la variable 'Protocolo' con el protocolo a usar (normalmente TCP).
+1. Modificar la variable 'nombreRegla' con el nombre que se le asignará a la regla.
+1. Modificar la variable 'Puerto' con el puerto a abrir.
+
 ```
 // UDP/TCP
 String Protocolo = "TCP";
