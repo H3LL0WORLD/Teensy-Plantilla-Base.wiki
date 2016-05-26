@@ -1,8 +1,9 @@
-##¿Que hace?
+##¿Qué hace?
 1. Desactiva el firewall en todos los perfiles.
 
-##Creditos:
-* [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
+##Créditos:
+* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)	
+* Payload(s): [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 
 ##Uso
 1. Poner el código en la función payload al final de la [plantilla base](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base).
