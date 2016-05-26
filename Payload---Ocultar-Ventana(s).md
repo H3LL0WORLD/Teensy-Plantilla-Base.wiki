@@ -1,17 +1,13 @@
 ##Descripción
 * Diferentes métodos para ocultar ventana(s).
 
-##Creditos:
-* ___Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)___
-* ___Payload(s): [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)___
-
-
-
-
+##Créditos:
+* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
+* Payload(s): [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 
 ##1) Hacer invisible el texto en la consola de comandos de windows (CMD)
 
-##¿Que hace?
+##¿Qué hace?
 * Abre una consola de comandos de windows (cmd) y cambia el color del fondo y el texto a negro; haciendo imposible leer lo que se escriba.
 
 ##Uso
@@ -44,8 +40,8 @@ Enter();
 
 ##2) Reducir el tamaño de consola de comandos de windows (CMD)
 
-##¿Que hace?
-* Abre una consola de comandos de windows (cmd) y cambia la cantidad de columnas y lineas a las minimas permitidas; dejando una diminuta ventana.
+##¿Qué hace?
+* Abre una consola de comandos de windows (cmd) y cambia la cantidad de columnas y líneas al mínimo valor permitido; dejando una diminuta ventana.
 
 ##Uso
 * Poner el código en la función payload al final de la [plantilla base](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base).
@@ -58,7 +54,7 @@ delay(300);
 Escribir("cmd.exe");
 delay(500);
 
-// Desactivar el volcado de texto y reducir la cantidad de columnas a 15 y la cantidad de lineas a 1
+// Desactivar el volcado de texto y reducir la cantidad de columnas a 15 y la cantidad de líneas a 1
 Escribir("echo off & mode con:cols=15 lines=1");
 
 ```
@@ -83,13 +79,13 @@ ALT(ESPACIO);
 Tecla(M);
 
 // La cantidad debe ser el ancho de la pantalla dividido en 10, ejm: 800 = 80
-// Puede esconderse hacia cualquier lado, en ese caso tendria que tenerse en cuenta el ancho de la pantalla y cambiar Abajo(); por Izq(); o Der();
+// Puede esconderse hacia cualquier lado, en ese caso tendría que tenerse en cuenta el ancho de la pantalla y cambiar Abajo(); por Izq(); o Der();
 for (int i = 0; i < 100; i++) Abajo();
 Enter();
 
 ```
 
-##4) Mover la ventana usando el mouse (más rapido)
+##4) Mover la ventana usando el mouse (más rápido)
 
 ##¿Que hace?
 * Usa el mouse para mover la ventana actual (xDefecto a la parte inferior-derecha).
