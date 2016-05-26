@@ -10,11 +10,12 @@
 
 ## Uso
 1. Descargar [plantilla base](https://github.com/H3LL0WORLD/TeensyPayloads).
-1. Poner el codigo entre la función payload al final de la plantilla.
+1. Poner el código entre la función payload al final de la plantilla.
 1. Cambiar el valor de las variables: FROM, TO, PASS, x64, x32
 1. Compilar y ejecutar.
 
-### Creditos
+### Créditos
+* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 * [Payload original](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---mimikatz-payload) para USB Rubber Ducky por: redmeatuk.
 * Mejoras y versión para Teensy [H3ll0WORLD](https://www.facebook.com/HolaMundo.yt)
 
