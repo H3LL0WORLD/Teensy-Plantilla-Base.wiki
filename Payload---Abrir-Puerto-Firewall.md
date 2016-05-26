@@ -1,8 +1,9 @@
-##¿Que hace?
+##¿Qué hace?
 1. Crea una regla en el firewall para abrir el puerto con el protocolo especificado.
 
-##Creditos:
-* [Versión para USB Rubber Ducky](http://ducktoolkit-411.rhcloud.com/ScriptServlet), credito a sus respectivos autores.
+##Créditos:
+* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
+* [Versión para USB Rubber Ducky](http://ducktoolkit-411.rhcloud.com/ScriptServlet), crédito a sus respectivos autores.
 * Version para Teensy 3.2 y mejoras: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 
 ##Uso
