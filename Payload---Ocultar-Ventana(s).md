@@ -2,7 +2,7 @@
 * Diferentes métodos para ocultar ventana(s).
 
 ##Creditos:
-* ___Plantilla: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)___
+* ___Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)___
 * ___Payload(s): [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)___
 
 
