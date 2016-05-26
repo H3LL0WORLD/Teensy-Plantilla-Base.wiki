@@ -4,6 +4,11 @@
 1. Ejecuta mimikatz basándose en la arquitectura del sistema.
 1. Guarda el log con la información en la USB.
 
+##Créditos
+* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
+* Basado en la [versión](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---mimikatz-payload) para la USB Rubber Ducky
+* Mejoras y versión para la Teensy 3.2 por [H3LLOW0RLD](https://www.facebook.com/HolaMundo.YT/)
+
 ##Requisitos
 * USB con la versión de mimikatz para 32 y 64 bits, descargar [aquí](http://blog.gentilkiwi.com/mimikatz).
 * Los ejecutables deben llamarse "mimikatz64.exe" y "mimikatz32.exe" y deben estar en la carpeta raíz de la USB.
@@ -12,11 +17,6 @@
 1. Poner el código en la función payload al final de la [plantilla base](https://github.com/H3LL0WORLD/TeensyPayloads).
 1. Editar el valor de la variable 'USB_LABEL' con el nombre de la USB.
 1. Compilar y ejecutar
-
-##Créditos
-* Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
-* Basado en la [versión](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---mimikatz-payload) para la USB Rubber Ducky
-* Mejoras y versión para la Teensy 3.2 por [H3LLOW0RLD](https://www.facebook.com/HolaMundo.YT/)
 
 ```
 // Etiqueta USB
