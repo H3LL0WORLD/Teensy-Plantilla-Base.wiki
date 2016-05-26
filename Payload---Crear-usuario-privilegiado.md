@@ -1,7 +1,7 @@
 ##¿Qué hace?
 1. Agrega un nuevo usuario.
 1. Agrega el usuario al grupo de administradores.
-1. Agregar el usuario a la lista de cuentas especiales
+1. Agrega el usuario a la lista de cuentas especiales
 
 ##Créditos:
 * Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
