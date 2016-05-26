@@ -7,6 +7,6 @@ Payloads creados usando la [plantilla base](https://github.com/H3LL0WORLD/Teensy
 * [Payload - Crear usuario privilegiado](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Crear-usuario-privilegiado)
 * [Payload - Iniciar red hospedada](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Iniciar-red-hospedada)
 * [Payload - Desactivar Firewall](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Desactivar-Firewall)
-* [Payload - Envenenamiento local DNS](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---%5BDNS%5D-Envenenamiento-local)
+* [Payload - Envenenamiento local DNS](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Envenenamiento-local-DNS)
 * [Payload - Desactivar UAC](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Desactivar-UAC)
 * [Payload - Ocultar Ventana(s)](https://github.com/H3LL0WORLD/Teensy-Plantilla-Base/wiki/Payload---Ocultar-Ventana(s))
