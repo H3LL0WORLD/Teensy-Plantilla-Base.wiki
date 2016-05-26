@@ -1,4 +1,4 @@
-### ¿Que hace?
+### ¿Qué hace?
 1. Descarga mimikatz.
 1. Extrae contraseñas de inicio de sesión (Windows).
 1. Envía log por correo.
@@ -17,7 +17,7 @@
 ### Créditos
 * Plantilla Base: [H3LL0WORLD](https://www.facebook.com/HolaMundo.YT/)
 * [Payload original](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---mimikatz-payload) para USB Rubber Ducky por: redmeatuk.
-* Mejoras y versión para Teensy [H3ll0WORLD](https://www.facebook.com/HolaMundo.yt)
+* Mejoras y versión para Teensy [H3LL0WORLD](https://www.facebook.com/HolaMundo.yt)
 
 ```
 // Desde donde se enviará el correo
